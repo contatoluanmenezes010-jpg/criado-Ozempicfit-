@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz – Controle+Glicemia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="../plugin-quiz/quiz-style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="container">
+            <h1 class="logo">Controle+<span>Glicemia</span></h1>
+            <nav class="menu">
+                <a href="index.html">Home</a>
+                <a href="index.html#funcionalidades">Funcionalidades</a>
+                <a href="precos.html">Preços</a>
+                <a href="depoimentos.html">Depoimentos</a>
+                <a href="quiz.html" class="btn-quiz">Fazer Quiz →</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="quiz-section">
+        <div class="container">
+            <h2>Este App é Ideal Para Você? Responda 5 Perguntas e Saiba!</h2>
+            <div class="quiz-container" id="quiz">
+                <!-- PERGUNTA 1 -->
+                <div class="pergunta active" id="pergunta1">
+                    <p>1. Você faz uso de Ozempic ou outro medicamento para controle glicêmico por injeção?</p>
+                    <div class="opcoes">
+                        <label><input type="radio" name="q1" value="sim"> Sim</label>
+                        <label><input type="radio" name="q1" value="nao"> Não</label>
+                    </div>
+                    <button class="btn-proximo" onclick="proximaPergunta(1)">Próxima →</button>
+                </div>
+
+                <!-- PERGUNTA 2 -->
+                <div class="pergunta" id="pergunta2">
+                    <p>2. Você busca acompanhar sua ingestão de proteínas, fibras ou água diariamente?</p>
+                    <div class="opcoes">
+                        <label><input type="radio" name="q2" value="sempre"> Sim, sempre</label>
+                        <label><input type="radio" name="q2" value="asvezes"> Às vezes</label>
+                        <label><input type="radio" name="q2" value="nao"> Não</label>
+                    </div>
+                    <button class="btn-anterior" onclick="voltaPergunta(2)">← Anterior</button>
+                    <button class="btn-proximo" onclick="proximaPergunta(2)">Próxima →</button>
+                </div>
+
+                <!-- PERGUNTA 3 -->
+                <div class="pergunta" id="pergunta3">
+                    <p>3. Já teve dificuldade em lembrar as datas das suas injeções?</p>
+                    <div class="opcoes">
+                        <label><input type="radio" name="q3" value="muitas"> Muitas vezes</label>
+                        <label><input type="radio" name="q3" value="algumas"> Algumas vezes</label>
+                        <label><input type="radio" name="q3" value="nunca"> Nunca</label>
+                    </div>
+                    <button class="btn-anterior" onclick="voltaPergunta(3)">← Anterior</button>
+                    <button class="btn-proximo" onclick="proximaPergunta(3)">Próxima →</button>
+                </div>
+
+                <!-- PERGUNTA 4 -->
+                <div class="pergunta" id="pergunta4">
+                    <p>4. Você gostaria de receber lembretes personalizados para cuidados com sua saúde?</p>
+                    <div class="opcoes">
+                        <label><input type="radio" name="q4" value="sim"> Sim</label>
+                        <label><input type="radio" name="q4" value="nao"> Não, prefiro controlar manualmente</label>
+                    </div>
+                    <button class="btn-anterior" onclick="voltaPergunta(4)">← Anterior</button>
+                    <button class="btn-proximo" onclick="proximaPergunta(4)">Próxima →</button>
+                </div>
+
+                <!-- PERGUNTA 5 -->
+                <div class="pergunta" id="pergunta5">
+                    <p>5. Você utiliza celular Android ou iOS no dia a

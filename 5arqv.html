@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preços – Controle+Glicemia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Estilo adicional para o PIX */
+        .pix-container {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f0fff4;
+            border-radius: 5px;
+            text-align: center;
+            display: none;
+        }
+        .pix-container.active {
+            display: block;
+        }
+        .pix-chave {
+            font-weight: bold;
+            color: #2E8B57;
+            font-size: 18px;
+            margin: 10px 0;
+        }
+        .btn-copiar {
+            background-color: #2E8B57;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="container">
+            <h1 class="logo">Controle+<span>Glicemia</span></h1>
+            <nav class="menu">
+                <a href="index.html">Home</a>
+                <a href="index.html#funcionalidades">Funcionalidades</a>
+                <a href="precos.html">Preços</a>
+                <a href="depoimentos.html">Depoimentos</a>
+                <a href="quiz.html" class="btn-quiz">Fazer Quiz →</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="precos-section">
+        <div class="container">
+            <h2>Planos que Se Ajustam ao Seu Bolso</h2>
+            <div class="planos-container">
+                <!-- PLANO BÁSICO -->
+                <div class="plano-card">
+                    <h3>Plano Básico</h3>
+                    <p class="preco">GRATUITO</p>
+                    <ul>
+                        <li>Registro de até 10 injeções por mês</li>
+                        <li>Controle simples de nutrientes</li>
+                        <li>3 lembretes ativos</li>
+                        <li>Acesso a conteúdo básico</li>
+                    </ul>
+                    <a href="https://play.google.com/store" class="btn-plano">Baixar Grátis →</a>
+                </div>
+
+                <!-- PLANO PREMIUM MENSAL -->
+                <div class="plano-card destaque">
+                    <h3>Plano Premium Mensal</h3>
+                    <p class="preco">R$ 19,90 <span>/mês</span></p>
+                    <p class="desconto">25% de desconto para primeiros 100 usuários!</p>
+                    <p class="preco-final">Valor com desconto: <b>R$ 14,93</b></p>
+                    <ul>
+                        <li>Registro ilimitado de injeções</li>
+                        <li>Banco de dados completo de alimentos</li>
+                        <li>Lembretes ilimitados</li>
+                        <li>Relatórios semanais e mensais</li>
+                        <li>Suporte prioritário</li>
+                        <li>Exportação de dados em PDF</li>
+                    </ul>
+                    <div class="botoes-pagamento">
+                        <button class="btn-plano pagamento-btn" onclick="iniciarPagamentoGateway('premium_mensal', 25)">Cartão / Boleto →</button>
+                        <button class="btn-plano pagamento-btn pix-btn" onclick="mostrarPix('premium_mensal', 25)">Pagar com PIX →</button>
+                    </div>
+                    <!-- Área do PIX -->
+                    <div class="pix-container" id="pix-premium-mensal">
+                        <h4>Pagar com PIX</h4>
+                        <p>Chave PIX: <span class="pix-chave">91982153174</span></p>
+                        <p>Valor a pagar: <b>R$ 14,93</b></p>
+                        <p>Descrição: Controle+Glicemia - Plano Premium Mensal</p>
+                        <button class="btn-copiar" onclick="copiarPix('91982153174')">Copiar Chave PIX</button>
+                        <p>*Após pagamento, envie o comprovante para: suporte@controlemaisglicemia.com.br</p>
+                    </div>
+                </div>
+
+                <!-- PLANO PREMIUM ANUAL -->
+                <div class="plano-card">
+                    <h3>Plano Premium Anual</h3>
+                    <p class="preco">R$ 199,90 <span>/ano</span></p>
+                    <p class="economia">Economize R$ 38,90 em relação ao mensal!</p>
+                    <p class="preco-final">Valor com desconto: <b>R$ 179,91</b></p>
+                    <ul>
+                        <li>Todos os benefícios do plano mensal</li>
+                        <li>Acesso antecipado a novas funcionalidades</li>
+                        <li>Parcerias exclusivas com marcas de saúde</li>
+                    </ul>
+                    <div class="botoes-pagamento">
+                        <button class="btn-plano pagamento-btn" onclick="iniciarPagamentoGateway('premium_anual', 10)">Cartão / Boleto →</button>
+                        <button class="btn-plano pagamento-btn pix-btn" onclick="mostrarPix('premium_anual', 10)">Pagar com PIX →</button>
+                    </div>
+                    <!-- Área do PIX -->
+                    <div class="pix-container" id="pix-premium-anual">
+                        <h4>Pagar com PIX</h4>
+                        <p>Chave PIX: <span class="pix-chave">91982153174</span></p>
+                        <p>Valor a pagar: <b>R$ 179,91</b></p>
+                        <p>Descrição: Controle+Glicemia - Plano Premium Anual</p>
+                        <button class="btn-copiar" onclick="copiarPix('91982153174')">Copiar Chave PIX</button>
+                        <p>*Após pagamento, envie o comprovante para: suporte@controlemaisglicemia.com.br</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-links">
+                <a href="politica-privacidade.html">Política de Privacidade</a>
+                <a href="#">Termos de Uso</a>
+                <a href="#">Fale Conosco</a>
+            </div>
+            <div class="rodape-redes">
+                <a href="https://instagram.com/controlemaisglicemia">Instagram</a>
+                <a href="https://facebook.com/controlemaisglicemia">Facebook</a>
+                <a href="https://wa.me/5591982153174">WhatsApp</a>
+            </div>
+            <p class="rodape-aviso">Este aplicativo é uma ferramenta de acompanhamento – sempre consulte seu médico.</p>
+            <p class="rodape-copy">© 2026 Controle+Glicemia – Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../gateway-pagamento/mercado-pago-integracao.js"></script>
+    <script>
+        // Função para mostrar a área do PIX
+        function mostrarPix(plano, desconto) {
+            // Esconde todas as áreas de PIX
+            document.querySelectorAll('.pix-container').forEach(area => area.classList.remove('active'));
+            // Mostra a área correspondente
+            document.getElementById(`pix-${plano.replace('_', '-')}`).classList.add('active');
+            // Rola a tela para mostrar o PIX
+            window.scrollTo({top: document.getElementById(`pix-${plano.replace('_', '-')}`).offsetTop - 100, behavior: 'smooth'});
+        }
+
+        // Função para copiar a chave PIX
+        function copiarPix(chave) {
+            navigator.clipboard.writeText(chave);
+            alert('Chave PIX copiada com sucesso!');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento Aprovado – Controle+Glicemia</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="container">
+            <h1 class="logo">Controle+<span>Glicemia</span></h1>
+            <nav class="menu">
+                <a href="index.html">Home</a>
+                <a href="index.html#funcionalidades">Funcionalidades</a>
+                <a href="precos.html">Preços</a>
+                <a href="depoimentos.html">Depoimentos</a>
+                <a href="quiz.html" class="btn-quiz">Fazer Quiz →</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="sucesso-section">
+        <div class="container">
+            <h2>✅ Pagamento Aprovado com Sucesso!</h2>
+            <div class="sucesso-conteudo">
+                <p>Obrigado por escolher o Controle+Glicemia!</p>
+                <p>Seu acesso já foi liberado – verifique seu e-mail para receber as instruções de login.</p>
+                <p>Se você pagou via PIX e ainda não recebeu o acesso, envie o comprovante para:</p>
+                <p class="email-contato">suporte@controlemaisglicemia.com.br</p>
+                <p>Ou entre em contato pelo WhatsApp: <a href="https://wa.me/5591982153174">91 98215-3174</a></p>
+                
+                <a href="https://play.google.com/store" class="btn-principal">Baixar o App Agora →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-links">
+                <a href="politica-privacidade.html">Política de Privacidade</a>
+                <a href="#">Termos de Uso</a>
+                <a href="#">Fale Conosco</a>
+            </div>
+            <div class="rodape-redes">
+                <a href="https://instagram.com/controlemaisglicemia">Instagram</a>
+                <a href="https://facebook.com/controlemaisglicemia">Facebook</a>
+                <a href="https://wa.me/5591982153174">WhatsApp</a>
+            </div>
+            <p class="rodape-aviso">Este aplicativo é uma ferramenta de acompanhamento – sempre consulte seu médico.</p>
+            <p class="rodape-copy">© 2026 Controle+Glicemia – Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

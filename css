@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+:root {
+    --cor-principal: #2E8B57;
+    --cor-secundaria: #4CAF50;
+    --cor-texto: #333;
+    --cor-fundo: #f9f9f9;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+    background: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 999;
+}
+
+.cabecalho .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--cor-texto);
+    font-size: 24px;
+}
+
+.logo span {
+    color: var(--cor-principal);
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--cor-texto);
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+.btn-quiz, .btn-principal {
+    background: var(--cor-principal);
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.btn-quiz:hover, .btn-principal:hover {
+    background: var(--cor-secundaria);
+}
+
+/* HERO */
+.hero {
+    padding: 150px 0 80px;
+    background: var(--cor-fundo);
+    display: flex;
+    align-items: center;
+}
+
+.hero .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.hero-texto h2 {
+    font-size: 36px;
+    color: var(--cor-texto);
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.hero-texto p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.hero-img img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* FUNCIONALIDADES */
+.funcionalidades {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.funcionalidades h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+    color: var(--cor-texto);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.card img {
+    width: 60px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: var(--cor-principal);
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* RODAPÉ */
+.rodape {
+    background: var(--cor-texto);
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.rodape-links a, .rodape-redes a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+.rodape-links {
+    margin-bottom: 20px;
+}
+
+.rodape-redes {
+    margin-bottom: 30px;
+}
+
+.rodape-aviso {
+    font-size: 12px;
+    margin-bottom: 10px;
+    opacity: 0.8;
+}
+
+.rodape-copy {
+    font-size: 12px;
+    opacity: 0.6;
+}
+
+/* RESPONSIVO */
+@media (max-width: 992px) {
+    .hero .container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu {
+        display: none; /* Menu hambúrguer ativado via JS */
+    }
+}
+
+@media (max-width: 576px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-texto h2 {
+        font-size: 28px;
+    }
+}
